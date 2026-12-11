@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ChatLens - Twitch, YouTube and TikTok chat in one place</title>
+  <meta name="description" content="ChatLens is a free Windows app for streamers: read Twitch, YouTube and TikTok chat in one merged feed with more context.">
+  <link rel="icon" href="logo.png">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="wrap">
+    <nav>
+      <a class="brand" href="./"><img src="logo.png" alt="">ChatLens</a>
+      <div class="links">
+        <a href="#features">Features</a>
+        <a href="privacy.html">Privacy</a>
+        <a href="terms.html">Terms</a>
+      </div>
+    </nav>
+
+    <header class="hero">
+      <img class="logo" src="logo.png" alt="ChatLens logo">
+      <h1 class="fade">Every chat.<br>One clean feed.</h1>
+      <p class="lead fade d1">ChatLens is a free Windows app for streamers. Read Twitch, YouTube and TikTok chat
+        together, and see what the platforms don't show you.</p>
+      <div class="fade d2">
+        <a class="btn primary" id="download" href="#">&#8595;&nbsp; Download for Windows</a>
+        <a class="btn ghost" href="#features">See features</a>
+      </div>
+      <p class="small fade d3">Free to use &middot; Windows 10 and 11 &middot; Sign in with Google</p>
+
+      <div class="platforms fade d3">
+        <span class="chip glass"><span class="dot" style="background:#9146ff"></span>Twitch</span>
+        <span class="chip glass"><span class="dot" style="background:#ff0033"></span>YouTube</span>
+        <span class="chip glass"><span class="dot" style="background:#fe2c55"></span>TikTok</span>
+      </div>
+    </header>
+
+    <section id="features">
+      <h2>Made for reading fast chats</h2>
+      <p class="sub">Everything you need to keep up, without the noise.</p>
+      <div class="grid">
+        <div class="card glass"><div class="icon">&#128172;</div><h3>Merged live feed</h3>
+          <p>Twitch, YouTube and TikTok messages in one list, each with a small platform mark.</p></div>
+        <div class="card glass"><div class="icon">&#10067;</div><h3>Never miss a question</h3>
+          <p>Questions from chat are collected in their own tab, so they don't scroll away.</p></div>
+        <div class="card glass"><div class="icon">&#10024;</div><h3>First-time chatters</h3>
+          <p>New faces are highlighted, so you can say hi to people the moment they show up.</p></div>
+        <div class="card glass"><div class="icon">&#127873;</div><h3>Events in one place</h3>
+          <p>Subs, raids, Super Chats, memberships, TikTok gifts and cheers in a clean events list.</p></div>
+        <div class="card glass"><div class="icon">&#128202;</div><h3>Live stats</h3>
+          <p>Messages per minute, chatters, platform split, top chatters and top emotes.</p></div>
+        <div class="card glass"><div class="icon">&#128100;</div><h3>Chatter profiles</h3>
+          <p>Click anyone to see their messages this stream, when they arrived and their membership.</p></div>
+        <div class="card glass"><div class="icon">&#128512;</div><h3>All the emotes</h3>
+          <p>Twitch, 7TV, BTTV and FFZ emotes and YouTube custom emoji, shown as images.</p></div>
+        <div class="card glass"><div class="icon">&#127912;</div><h3>12 themes</h3>
+          <p>Gradient themes from Aurora to Midnight, plus light themes, and four text sizes.</p></div>
+      </div>
+    </section>
+
+    <section>
+      <h2>Your data stays on your PC</h2>
+      <div class="privacy-box glass">
+        <p>ChatLens has no servers and no tracking. When you sign in with Google, ChatLens only receives your
+          name, email address and profile picture, and keeps them on your own computer.</p>
+        <ul>
+          <li>No ads, no analytics, nothing sold.</li>
+          <li>Chat is read straight from Twitch, YouTube and TikTok.</li>
+          <li>Sign out at any time in Settings.</li>
+        </ul>
+        <p style="margin-top:14px">Read the full <a href="privacy.html">Privacy Policy</a> and
+          <a href="terms.html">Terms of Service</a>.</p>
+      </div>
+    </section>
+
+    <footer>
+      &copy; <span id="year">2026</span> ChatLens
+      <a href="privacy.html">Privacy Policy</a>
+      <a href="terms.html">Terms of Service</a>
+    </footer>
+  </div>
+
+  <script>
+    // Download button points to the latest GitHub release of this repository.
+    const user = location.hostname.split(".")[0];
+    const repo = location.pathname.split("/").filter(Boolean)[0] || "";
+    if (location.hostname.endsWith("github.io") && repo) {
+      document.getElementById("download").href = `https://github.com/${user}/${repo}/releases/latest`;
+    }
+    document.getElementById("year").textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>

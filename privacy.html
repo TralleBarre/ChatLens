@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Privacy Policy - ChatLens</title>
+  <link rel="icon" href="logo.png">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="wrap">
+    <nav>
+      <a class="brand" href="./"><img src="logo.png" alt="">ChatLens</a>
+      <div class="links"><a href="./">Home</a><a href="terms.html">Terms</a></div>
+    </nav>
+
+    <article class="doc glass">
+      <h1>Privacy Policy</h1>
+      <p class="date">Last updated: December 11, 2026</p>
+
+      <p>ChatLens is a free desktop app for Windows that lets streamers read Twitch, YouTube and TikTok live chat
+        in one place. This policy explains what information ChatLens uses and why. In short: ChatLens has no
+        servers of its own, does not track you and never sells or shares your data.</p>
+
+      <h2>1. Signing in with Google</h2>
+      <p>You sign in to ChatLens with your Google account. ChatLens only asks Google for the basic
+        <code>openid</code>, <code>email</code> and <code>profile</code> permissions, which give it:</p>
+      <ul>
+        <li>your name,</li>
+        <li>your email address,</li>
+        <li>your profile picture.</li>
+      </ul>
+      <p>This information is used only to sign you in and to show your name and picture inside the app. It is
+        stored on your own computer, together with a sign-in token that keeps you logged in. ChatLens does not
+        access your Gmail, Drive, contacts, YouTube account or any other Google data.</p>
+      <p>ChatLens' use of information received from Google APIs adheres to the
+        <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data
+        Policy</a>, including the Limited Use requirements.</p>
+
+      <h2>2. Optional Twitch connection</h2>
+      <p>If you choose to connect Twitch, ChatLens receives a Twitch access token, your Twitch username and user
+        ID. These are stored on your computer and used only to send chat messages you write and to look up
+        public information (account age, follow date) about chatters in the channel you are watching.</p>
+
+      <h2>3. Chat you read</h2>
+      <p>ChatLens shows public live chat from the channels you choose. Messages, usernames, badges and public
+        profile pictures are loaded directly from Twitch, YouTube and TikTok while the app is open. They are kept
+        in memory only for the current session and are not saved or uploaded anywhere.</p>
+
+      <h2>4. Services ChatLens connects to</h2>
+      <p>To work, the app talks directly from your computer to these services. Each has its own privacy policy.</p>
+      <table>
+        <tr><th>Service</th><th>Why</th><th>What it receives</th></tr>
+        <tr><td>Google</td><td>Sign-in</td><td>The sign-in request from your browser</td></tr>
+        <tr><td>Twitch</td><td>Reading and (optionally) sending chat</td><td>The channel name, your token if connected</td></tr>
+        <tr><td>YouTube</td><td>Reading live chat</td><td>The channel or video you open</td></tr>
+        <tr><td>TikTok and Euler Stream</td><td>Reading TikTok LIVE chat</td><td>The TikTok username you open</td></tr>
+        <tr><td>7TV, BetterTTV, FrankerFaceZ</td><td>Extra emotes (can be turned off)</td><td>The Twitch channel ID</td></tr>
+      </table>
+      <p>Like any website or app, these services can see your IP address when your computer connects to them.</p>
+
+      <h2>5. What ChatLens does not do</h2>
+      <ul>
+        <li>No ads, analytics or tracking.</li>
+        <li>No selling, renting or sharing of your information.</li>
+        <li>No ChatLens servers: the developer cannot see your data.</li>
+      </ul>
+
+      <h2>6. Storage and deleting your data</h2>
+      <p>Your settings and sign-in tokens are saved in one file on your computer:
+        <code>%USERPROFILE%\.chatlens\config.json</code>. To remove everything:</p>
+      <ul>
+        <li>sign out of Google (and disconnect Twitch) in ChatLens Settings, which also revokes the tokens, and</li>
+        <li>delete the <code>.chatlens</code> folder, or uninstall the app.</li>
+      </ul>
+      <p>You can also remove ChatLens' access at any time at
+        <a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a>.</p>
+
+      <h2>7. Children</h2>
+      <p>ChatLens is not directed at children under 13, and you must meet the minimum age required by Google,
+        Twitch, YouTube and TikTok to use their services.</p>
+
+      <h2>8. Changes</h2>
+      <p>If this policy changes, the new version will be posted on this page with a new date.</p>
+
+      <h2>9. Contact</h2>
+      <p>Questions about privacy? Use the support email shown on ChatLens' Google sign-in screen, or
+        <a id="issues" href="#">open an issue on GitHub</a>.</p>
+    </article>
+
+    <footer>&copy; 2026 ChatLens <a href="./">Home</a> <a href="terms.html">Terms of Service</a></footer>
+  </div>
+  <script>
+    const user = location.hostname.split(".")[0];
+    const repo = location.pathname.split("/").filter(Boolean)[0] || "";
+    if (location.hostname.endsWith("github.io") && repo) {
+      document.getElementById("issues").href = `https://github.com/${user}/${repo}/issues`;
+    }
+  </script>
+</body>
+</html>

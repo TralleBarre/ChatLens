@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Terms of Service - ChatLens</title>
+  <link rel="icon" href="logo.png">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="wrap">
+    <nav>
+      <a class="brand" href="./"><img src="logo.png" alt="">ChatLens</a>
+      <div class="links"><a href="./">Home</a><a href="privacy.html">Privacy</a></div>
+    </nav>
+
+    <article class="doc glass">
+      <h1>Terms of Service</h1>
+      <p class="date">Last updated: December 11, 2026</p>
+
+      <h2>1. The app</h2>
+      <p>ChatLens is a free Windows app for reading Twitch, YouTube and TikTok live chat. By downloading or using
+        ChatLens you agree to these terms.</p>
+
+      <h2>2. Free to use</h2>
+      <p>ChatLens is free. It is provided "as is", without any warranty. The developer is not liable for any
+        damage or loss that comes from using it, to the extent the law allows.</p>
+
+      <h2>3. Third-party platforms</h2>
+      <p>ChatLens is not made, endorsed or supported by Google, YouTube, Twitch or TikTok. Their names are used
+        only to describe what the app works with. When you use ChatLens you must still follow the rules and terms
+        of those platforms. YouTube and TikTok chat is read from their public live chat, so these features can
+        stop working at any time if the platforms change.</p>
+
+      <h2>4. Your account and behaviour</h2>
+      <ul>
+        <li>You are responsible for messages you send through ChatLens.</li>
+        <li>Do not use ChatLens to spam, harass people or break any platform's rules.</li>
+        <li>Do not try to misuse, reverse engineer or overload the services ChatLens connects to.</li>
+      </ul>
+
+      <h2>5. Privacy</h2>
+      <p>How ChatLens handles information is explained in the <a href="privacy.html">Privacy Policy</a>.</p>
+
+      <h2>6. Changes and ending</h2>
+      <p>ChatLens may change or stop at any time. These terms may be updated; the new version will be posted on
+        this page. You can stop using ChatLens whenever you want by signing out and uninstalling it.</p>
+
+      <h2>7. Contact</h2>
+      <p>Questions? Use the support email shown on ChatLens' Google sign-in screen, or
+        <a id="issues" href="#">open an issue on GitHub</a>.</p>
+    </article>
+
+    <footer>&copy; 2026 ChatLens <a href="./">Home</a> <a href="privacy.html">Privacy Policy</a></footer>
+  </div>
+  <script>
+    const user = location.hostname.split(".")[0];
+    const repo = location.pathname.split("/").filter(Boolean)[0] || "";
+    if (location.hostname.endsWith("github.io") && repo) {
+      document.getElementById("issues").href = `https://github.com/${user}/${repo}/issues`;
+    }
+  </script>
+</body>
+</html>
